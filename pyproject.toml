@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grpc-proto-linter"
+version = "1.0.0"
+description = "Protocol Buffers (.proto) syntax validator, tag conflict detector & style enforcer"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+proto-lint = "src.cli:main"
